@@ -1,0 +1,1 @@
+ALTER TABLE `safety_observations` ADD `capa_justification` json DEFAULT ('null');

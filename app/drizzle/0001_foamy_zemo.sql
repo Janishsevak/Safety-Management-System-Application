@@ -1,0 +1,1 @@
+ALTER TABLE `incident` ADD PRIMARY KEY(`incident_id`);
